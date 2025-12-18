@@ -18,7 +18,7 @@ jobs:
                     python -m pip install --upgrade pip
                     
             - name: "Send Email by executing python script"
-              run: python script.py     
+              run: python mail.py     
               env:
                 WORKFLOW_NAME: ${{ github.workflow }}
                 REPO_NAME: ${{ github.repository }}
